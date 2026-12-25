@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.4](https://github.com/mertkayacs/reevesagents-skill/compare/v1.0.3...v1.0.4) (2026-12-25)
+
+
+### Bug Fixes
+
+* **install:** keep paths intact when HOME contains spaces ([#32](https://github.com/mertkayacs/reevesagents-skill/issues/32)) ([ba3e48c](https://github.com/mertkayacs/reevesagents-skill/commit/ba3e48c8d5f7604f7acc191e69e5357f723d7a28))
+
 ## [1.0.3](https://github.com/mertkayacs/reevesagents-skill/compare/v1.0.2...v1.0.3) (2026-12-16)
 
 
